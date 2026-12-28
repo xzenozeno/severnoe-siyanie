@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как возникает северное сияние</title><meta name="description" content="Путь от вспышки на Солнце до зелёного неба и почему сияние бывает разных цветов."><meta name="theme-color" content="#07121d">
+<meta property="og:title" content="Как возникает северное сияние"><meta property="og:description" content="Путь от вспышки на Солнце до зелёного неба и почему сияние бывает разных цветов."><meta property="og:type" content="website"><meta property="og:image" content="https://xzenozeno.github.io/severnoe-siyanie/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307121d'/%3E%3Cpath d='M5 22c5-9 8 2 12-6s6-2 10-9' stroke='%238ff0b4' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/spectral-cyr.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
+<header class="sky "><canvas data-power=".5" aria-hidden="true"></canvas><svg class="hills" viewBox="0 0 1440 230" preserveAspectRatio="none" aria-hidden="true"><path fill="#2b4a57" d="M0 120C130 70 210 40 330 62s170 70 300 40 190-92 330-72 160 74 270 66 150-40 210-52v186H0z"/><path fill="#7f9aa7" d="M0 168c150-52 270-60 410-24s230 40 370 2 250-58 390-20 190 34 270 18v86H0z"/><path fill="#eaf0f3" d="M0 196c190-34 330-26 500-4s330 26 500 0 300-30 440-8v46H0z"/></svg>
+<nav class="wrap" aria-label="Страницы сайта"><ul><li><a href="./">Сияние</a></li><li><a href="kak.html" aria-current=page>Как возникает</a></li><li><a href="gde.html">Где смотреть</a></li></ul></nav>
+<div class="wrap copy"><h1>Как это<br>возникает</h1><p class="lead">От выброса на Солнце до зелёного неба над тундрой обычно проходит от одного до четырёх дней.</p></div></header>
+<main><section><div class="wrap"><h2>Путь длиной 150 миллионов километров</h2><ol class="rows">
+<li><h3>1. Солнце</h3><p>Из солнечной короны постоянно улетает солнечный ветер, поток протонов и электронов со скоростью 300–800&nbsp;км/⁠с. Иногда Солнце выбрасывает сразу целое облако плазмы.</p></li>
+<li><h3>2. Магнитный щит</h3><p>Магнитное поле Земли отклоняет большую часть потока. С ночной стороны оно вытягивается в длинный хвост и копит в нём энергию.</p></li>
+<li><h3>3. Разрядка</h3><p>Силовые линии в хвосте перестраиваются, и электроны несутся вдоль них обратно к Земле, к кольцам вокруг магнитных полюсов.</p></li>
+<li><h3>4. Свет</h3><p>На высоте 100–300 км электроны сталкиваются с кислородом и азотом. Атомы получают лишнюю энергию и отдают её вспышкой света.</p></li></ol></div></section>
+<div class="dark pad"><div class="wrap"><h2>Цвет зависит от высоты</h2><div class="alt">
+<div class="column" id="col" aria-hidden="true"><i style="bottom:0;border:0">Земля</i><i style="bottom:25%;transform:translateY(100%)">100 км, граница космоса</i><i style="bottom:50%;transform:translateY(100%)">200 км</i><i style="bottom:75%;transform:translateY(100%)">300 км</i><i style="top:0;border:0">400 км, орбита МКС</i><b id="mark"></b></div>
+<div class="read"><output id="km" for="h">120 км</output><h3 id="gas"></h3><p id="why"></p><label for="h">Высота над землёй</label><input id="h" type="range" min="0" max="400" step="5" value="120"></div></div></div></div>
+<section><div class="wrap duo"><div class="text"><h2>Почему чаще всего зелёное</h2><p>На высоте 100–200 км много атомарного кислорода, и зелёная линия у него самая яркая. К тому же ночью глаз лучше всего чувствует именно этот цвет.</p></div><div class="text"><h2>Почему камера видит больше</h2><p>В темноте глаз почти не различает цвета, поэтому слабое сияние кажется белёсым облаком. Камера копит свет несколько секунд и показывает зелёный, розовый и фиолетовый.</p></div></div></section>
+<section><div class="wrap next"><a href="gde.html"><strong>Где смотреть</strong><span>Выберите силу бури и узнайте, в каких городах России её будет видно.</span></a></div></section></main>
+<footer><div class="wrap"><p>Небо на этих страницах нарисовано кодом, это не фотография. Границы видимости посчитаны по шкале NOAA и геомагнитным широтам городов (модель AACGM), поэтому они примерные.</p></div></footer>
+<script src="aurora.js"></script><script>
+const L=[[80,"Здесь темно","Воздух слишком плотный: частицы растратили энергию выше и сюда почти не долетают. Самолёты летают на 10–12 км, то есть сияние всегда намного выше них."],
+[100,"Азот: фиолетовый и малиновый","Сюда добираются только самые быстрые электроны. Они подсвечивают нижний край занавеси, и такая кайма появляется в сильные бури."],
+[200,"Кислород: зелёный","Самый частый цвет сияния, длина волны 557,7 нм. Атом кислорода светит примерно через 0,7 секунды после удара."],
+[401,"Кислород: красный","Длина волны 630 нм. Атому нужно почти две минуты, чтобы отдать этот свет, поэтому красный виден только высоко, где воздух разрежен и атомы редко сталкиваются."]];
+const C=["#dbe8ee","#b3a6ff","#8ff0b4","#ff8488"],$=i=>document.getElementById(i),h=$("h");
+function f(){const v=+h.value,i=L.findIndex(l=>v<l[0]);$("km").textContent=v+" км";$("gas").textContent=L[i][1];$("gas").style.color=C[i];$("why").textContent=L[i][2];$("mark").style.bottom=v/4+"%";h.setAttribute("aria-valuetext",v+" км. "+L[i][1])}
+h.addEventListener("input",f);f()</script></body></html>

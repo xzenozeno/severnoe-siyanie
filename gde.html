@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Где смотреть северное сияние</title><meta name="description" content="Города России, в которых видно северное сияние при разной силе магнитной бури."><meta name="theme-color" content="#07121d">
+<meta property="og:title" content="Где смотреть северное сияние"><meta property="og:description" content="Города России, в которых видно северное сияние при разной силе магнитной бури."><meta property="og:type" content="website"><meta property="og:image" content="https://xzenozeno.github.io/severnoe-siyanie/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307121d'/%3E%3Cpath d='M5 22c5-9 8 2 12-6s6-2 10-9' stroke='%238ff0b4' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/spectral-cyr.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
+<header class="sky "><canvas data-power=".6" aria-hidden="true"></canvas><svg class="hills" viewBox="0 0 1440 230" preserveAspectRatio="none" aria-hidden="true"><path fill="#2b4a57" d="M0 120C130 70 210 40 330 62s170 70 300 40 190-92 330-72 160 74 270 66 150-40 210-52v186H0z"/><path fill="#7f9aa7" d="M0 168c150-52 270-60 410-24s230 40 370 2 250-58 390-20 190 34 270 18v86H0z"/><path fill="#eaf0f3" d="M0 196c190-34 330-26 500-4s330 26 500 0 300-30 440-8v46H0z"/></svg>
+<nav class="wrap" aria-label="Страницы сайта"><ul><li><a href="./">Сияние</a></li><li><a href="kak.html">Как возникает</a></li><li><a href="gde.html" aria-current=page>Где смотреть</a></li></ul></nav>
+<div class="wrap watch"><h1>Где смотреть</h1><div class="panel"><div><p class="kp"><output id="kp" for="k">Kp 5</output></p><p class="kpname" id="kn"></p><label for="k">Сила магнитной бури, индекс Kp от 0 до 9</label><input id="k" type="range" min="0" max="9" step="1" value="5"></div><ul class="cities" id="ct"></ul></div></div></header>
+<main><section><div class="wrap duo"><div class="text"><h2>Когда ехать</h2><p>На Кольском полуострове сезон длится с конца августа до середины апреля: летом ночи слишком светлые. Чаще всего сильные сияния бывают около равноденствий, в сентябре–октябре и в марте.</p><p>Лучшее время суток с девяти вечера до двух ночи. Закладывайте хотя бы три-четыре ночи: тучи срывают планы чаще, чем спокойное Солнце.</p></div>
+<div class="text"><h2>Как не пропустить</h2><p>Уезжайте от городских огней и ищите открытый вид на север. Дайте глазам двадцать минут привыкнуть к темноте и не смотрите в телефон.</p><p>Прогноз магнитных бурь на ближайшие дни публикуют <a href="https://xras.ru/">российская лаборатория солнечной астрономии</a> и <a href="https://www.swpc.noaa.gov/">американский центр космической погоды</a>.</p></div></div></section>
+<section><div class="wrap"><h2>Как снять на телефон или камеру</h2><ul class="rows">
+<li><h3>Опора</h3><p>Штатив или хотя бы камень. С рук снимок смажется.</p></li>
+<li><h3>Телефон</h3><p>Ночной режим, самая длинная выдержка, спуск по таймеру на три секунды.</p></li>
+<li><h3>Камера</h3><p>Диафрагма f/2,8 или шире, ISO 1600–3200, выдержка 5–15 секунд, ручной фокус на бесконечность.</p></li>
+<li><h3>Батарея</h3><p>На морозе садится в разы быстрее. Запасную держите во внутреннем кармане.</p></li></ul></div></section>
+<section><div class="wrap next"><a href="kak.html"><strong>Как возникает</strong><span>Поднимитесь от земли до 400 км и посмотрите, на какой высоте какой цвет.</span></a></div></section></main>
+<footer><div class="wrap"><p>Небо на этих страницах нарисовано кодом, это не фотография. Границы видимости посчитаны по шкале NOAA и геомагнитным широтам городов (модель AACGM), поэтому они примерные.</p></div></footer>
+<script src="aurora.js"></script><script>
+const G=[["Мурманск",66.2],["Норильск",65.9],["Нарьян-Мар",64.6],["Воркута",64.5],["Салехард",63.5],["Архангельск",61.6],["Петрозаводск",58.9],["Сыктывкар",58.8],["Якутск",57.4],["Санкт-Петербург",57],["Екатеринбург",54],["Казань",52.9],["Москва",52.7],["Новосибирск",52.1]],
+B=[66.5,64.5,62.4,60.4,58.3,56.3,54.2,52.2,50.1,48.1],
+N=["Полный штиль","Спокойно","Спокойно, обычная ночь","Небольшие возмущения","Поле возмущено, но это ещё не буря","Слабая буря, уровень G1","Умеренная буря, уровень G2","Сильная буря, уровень G3","Очень сильная буря, уровень G4","Экстремальная буря, уровень G5. Такое бывает несколько раз за 11 лет"],
+S=["не видно","низко на севере","высоко в небе"],$=i=>document.getElementById(i),k=$("k");
+$("ct").innerHTML=G.map(g=>"<li><b style='font-weight:400'>"+g[0]+"</b><span></span></li>").join("");
+function f(){const v=+k.value;$("kp").textContent="Kp "+v;$("kn").textContent=N[v];k.setAttribute("aria-valuetext","Kp "+v+". "+N[v]);
+[...$("ct").children].forEach((e,i)=>{const s=G[i][1]>=B[v]?2:G[i][1]>=B[v]-5?1:0;e.dataset.s=s;e.lastChild.textContent=S[s]});window.setAurora&&setAurora(.12+v*.098)}
+k.addEventListener("input",f);f()</script></body></html>
